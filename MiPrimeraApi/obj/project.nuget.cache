@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "AW01G+t5QWY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alms0\\MiPrimeraApi\\MiPrimeraApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alms0\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\alms0\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
